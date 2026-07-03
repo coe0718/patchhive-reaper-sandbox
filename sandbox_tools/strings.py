@@ -1,6 +1,6 @@
 def slugify(value):
     """Convert a label into a URL-ish slug."""
-    return value.strip().replace(" ", "-")
+    return '-'.join(value.strip().lower().split())
 
 
 def normalize_csv_name(value):
